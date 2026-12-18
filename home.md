@@ -1,52 +1,18 @@
-# Data Sentinel Documentation
+# Sentrix Documentation
 
-**Enterprise Data Quality for Databricks**  
-Continuous Data Quality Monitoring for Modern Lakehouses
+**Enterprise Data Quality for Databricks** â€” Continuous data quality monitoring inside your Databricks workspace.
 
-Data Sentinel is a **Databricks Native App**. Install from Marketplace, open from Databricks Apps, and authenticate with your existing workspace identity — no separate application login.
-
----
-
-## Guides
-
-| Guide | Audience | Description |
-|-------|----------|-------------|
-| [Quick Start](/quick-start.md) | All users | ~15-minute path after install |
-| [Installation Guide](/installation.md) | Admins / reviewers | Marketplace install and first-run flow |
-| [Administration Guide](/administration.md) | Admins | Scopes, UC GRANTs, Access Management, day-2 |
-| [FAQ](/faq.md) | All users | Common questions |
-| [Support](/support.md) | Customers / support | How to get help |
+Sentrix runs natively as a **Databricks App** with **Workspace Identity (OBO)** authentication, **Databricks Lakebase PostgreSQL** control-plane persistence, **Unity Catalog** discovery and least-privilege `GRANT` workflows, and **SQL Warehouse + Databricks Connect (Spark)** Great Expectations validation.
 
 ---
 
-## Legal
+## Start Here
 
-> Documents below are product drafts for Marketplace packaging. Confirm with counsel before treating as final contracts.
-
-| Document | Link |
-|----------|------|
-| Privacy Policy | [legal/privacy.md](/legal/privacy.md) |
-| Terms of Service | [legal/terms.md](/legal/terms.md) |
-| Support Policy | [legal/support-policy.md](/legal/support-policy.md) |
-| Software License | [legal/license.md](/legal/license.md) |
-
----
-
-## Product
-
-| Item | Value |
-|------|-------|
-| Product | Data Sentinel |
-| Distribution | Databricks App |
-| Version | 1.0.1 · RC1 |
-| Authentication | Databricks Workspace Identity (OBO) |
-
----
-
-## Deploy this site (GitHub Pages)
-
-This folder (`docs-site/`) is ready for GitHub Pages. After Pages is enabled on the repository:
-
-**Public URL:** `https://gokulakrishnan-info.github.io/data-sentinel-docs/`
-
-See [README.md](README.md) for enablement steps.
+| Topic | Description | Link |
+|-------|-------------|------|
+| **Quick Start** | First-hour path from Marketplace install to your first passing check | [Quick Start](quick-start.md) |
+| **Installation** | Workspace prerequisites, Lakebase Postgres setup, and Admin-only Setup Wizard | [Installation](installation.md) |
+| **User Guide** | Roles (Viewer / Editor / Admin), Asset Catalog, Rules, and Dashboards | [User Guide](user-guide.md) |
+| **Administration** | RBAC Access Management, Integrations, Workflows, and Upgrades | [Administration](administration.md) |
+| **Troubleshooting** | Resolving Lakebase connections, Setup 403s, UC scopes, and Scheduler checks | [Troubleshooting](troubleshooting.md) |
+| **Release Notes** | Latest changes in Sentrix `1.0.1` (RC1) | [Release Notes](release-notes.md) |

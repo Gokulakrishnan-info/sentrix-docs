@@ -1,7 +1,7 @@
-# Support Policy — Data Sentinel
+# Support Policy â€” Sentrix
 
 **Vendor:** Info Services  
-**Product:** Data Sentinel  
+**Product:** Sentrix  
 **Effective date:** 2026-07-21  
 **Website:** https://www.infoservices.com/
 
@@ -11,7 +11,7 @@
 
 ## 1. Scope
 
-This policy describes support for Data Sentinel installed from Databricks Marketplace.
+This policy describes support for Sentrix installed from Databricks Marketplace.
 
 ---
 
@@ -19,8 +19,8 @@ This policy describes support for Data Sentinel installed from Databricks Market
 
 | Channel | Contact | Hours |
 |---------|---------|-------|
-| Email | gokulakrishnan@infoservices.com | **10:00–17:00 IST**, business days |
-| Documentation | https://gokulakrishnan-info.github.io/data-sentinel-docs/ | 24×7 self-service |
+| Email | gokulakrishnan@infoservices.com | **10:00â€”17:00 IST**, business days |
+| Documentation | https://gokulakrishnan-info.github.io/sentrix-docs/ | 24â€”7 self-service |
 
 ---
 
@@ -28,7 +28,7 @@ This policy describes support for Data Sentinel installed from Databricks Market
 
 | Version | Support status |
 |---------|----------------|
-| 1.0.x | Current — full support |
+| 1.0.x | Current â€” full support |
 | Older | Best effort / upgrade recommended |
 
 ---
@@ -61,10 +61,10 @@ Support does not include:
 
 | Severity | Definition | Target response (within support hours) |
 |----------|------------|----------------------------------------|
-| S1 — Down | App unusable for all users | Same business day |
-| S2 — Major | Critical feature impaired | 1 business day |
-| S3 — Minor | Workaround available | 3 business days |
-| S4 — Question | How-to | 5 business days |
+| S1 â€” Down | App unusable for all users | Same business day |
+| S2 â€” Major | Critical feature impaired | 1 business day |
+| S3 â€” Minor | Workaround available | 3 business days |
+| S4 â€” Question | How-to | 5 business days |
 
 ---
 
@@ -77,4 +77,4 @@ Security patches and bug fixes are delivered via App updates. Customers are resp
 ## 8. Contact
 
 **gokulakrishnan@infoservices.com**  
-Info Services — Detroit (HQ), United States
+Info Services â€” Detroit (HQ), United States

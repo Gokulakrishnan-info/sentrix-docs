@@ -1,83 +1,47 @@
-# Data Sentinel Support
+# Sentrix Support Guide
 
 **Audience:** Customers, support engineers, Solutions Architects  
-**Product:** Data Sentinel — Enterprise Data Quality for Databricks
+**Product:** Sentrix â€” Enterprise Data Quality for Databricks
 
 ---
 
-## Support model
+## Support Tiers
 
 | Tier | Scope |
-|------|--------|
-| **Self-service** | This documentation site (Quick Start, Admin Guide, FAQ) |
-| **Workspace admin** | Databricks workspace issues, UC grants, warehouse binding |
-| **Product support** | Data Sentinel App behavior, bugs, licensing |
+|------|-------|
+| **Self-service** | Quick Start, Admin Guide, Troubleshooting Guide, FAQ |
+| **Customer Workspace Admin** | Databricks workspace networking, Lakebase project/compute status, UC `GRANT` execution, SQL warehouse binding |
+| **Product Support** | Sentrix App behavior, bugs, upgrades (`gokulakrishnan@infoservices.com`; corporate `support@` alias to be finalized in Phase 5) |
 
 ---
 
-## Contact
+## Links & Contacts
 
-| Channel | Value |
-|---------|-------|
-| Support email | [gokulakrishnan@infoservices.com](mailto:gokulakrishnan@infoservices.com) |
-| Documentation | This site (GitHub Pages) |
-| Privacy Policy | [Privacy Policy](legal/privacy.md) *(pending legal approval)* |
-| Terms | [Terms of Service](legal/terms.md) *(pending legal approval)* |
-
----
-
-## Information to include in support requests
-
-1. Databricks workspace region and workspace ID (not tokens)
-2. Data Sentinel App version (About panel or sidebar)
-3. User role (Admin / Editor / Viewer)
-4. Screenshot or description of the issue
-5. Whether Setup Wizard is complete
-6. Relevant App logs from **Databricks Apps ? Logs**
-
-**Never send:** PATs, OBO tokens, client secrets, or customer data samples in tickets.
+| Channel | URL / Value |
+|---------|-------------|
+| Support Email | `gokulakrishnan@infoservices.com` |
+| Documentation Portal | `https://gokulakrishnan-info.github.io/sentrix-docs/` |
+| Privacy Policy *(draft)* | `https://gokulakrishnan-info.github.io/sentrix-docs/#/legal/privacy` |
+| Terms of Service *(draft)* | `https://gokulakrishnan-info.github.io/sentrix-docs/#/legal/terms` |
 
 ---
 
-## Health checks (Admin / operator)
+## Information to Include in Support Tickets
 
-| Check | Expected |
-|-------|----------|
-| App opens in workspace | Authenticated Databricks user |
-| Setup Wizard complete | Dashboard accessible |
-| SQL warehouse bound | Warehouse validation passes in Setup / Integrations |
-| UC permissions | GRANT SQL executed by metastore admin; validation green |
+1. Databricks cloud & region plus workspace ID (no secrets or tokens)
+2. Sentrix App version (`1.0.1`) and target (`DATABRICKS_BUNDLE_TARGET`)
+3. Signed-in user role (`Admin` / `Editor` / `Viewer`) from **Settings** or `/api/auth/me`
+4. Output of `GET /ready` and Databricks App logs (redact sensitive identifiers)
+5. Whether Setup Wizard is complete and Lakebase endpoint state (`ACTIVE` vs. paused/idle)
 
----
-
-## Common issues
-
-### Authentication
-
-| Issue | Resolution |
-|-------|------------|
-| "Not authenticated" in App | Ensure User authorization is enabled on the App; restart after resource changes |
-| Wrong role | Admin assigns role in **Administration ? Access Management** |
-
-### Warehouse / permissions
-
-| Issue | Resolution |
-|-------|------------|
-| Warehouse validation fails | Confirm SQL warehouse resource is bound to the App |
-| Permission check fails | Run the generated GRANT SQL as metastore admin; revalidate in Integrations |
-
-### Rules / Dashboard
-
-| Issue | Resolution |
-|-------|------------|
-| No tables visible | Complete scopes in Setup or Integrations; refresh metadata |
-| Empty Dashboard | Run at least one rule from Asset Catalog |
+**Never share** PATs, OAuth headers/tokens, client secrets, or raw customer data rows in tickets.
 
 ---
 
-## Related guides
+## Health Checks
 
-- [Quick Start](quick-start.md)
-- [Installation Guide](installation.md)
-- [Administration Guide](administration.md)
-- [FAQ](faq.md)
+| Endpoint | Expected Response |
+|----------|-------------------|
+| `GET /health` | `200 OK` (`{"status": "ok", "service": "sentrix"}`) |
+| `GET /ready` | `200 OK` with Lakebase `postgres` and `sql_warehouse` checks healthy (`503` when dependencies are unavailable) |
+| `GET /api/auth/me` | Authenticated Databricks OBO user, Sentrix RBAC role, permissions, and `can_access_setup` flags |

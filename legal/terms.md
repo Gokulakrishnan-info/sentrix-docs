@@ -1,8 +1,8 @@
-# Terms & Conditions — Data Sentinel
+# Terms & Conditions â€” Sentrix
 
 **Effective date:** 2026-07-21  
 **Vendor:** Info Services  
-**Product:** Data Sentinel  
+**Product:** Sentrix  
 **Website:** https://www.infoservices.com/
 
 > **Product draft:** Prepared for Marketplace packaging from Info Services inputs.  
@@ -12,7 +12,7 @@
 
 ## 1. Agreement
 
-By installing or using Data Sentinel from Databricks Marketplace, you agree to these Terms, the Privacy Policy, and the applicable Databricks Marketplace terms.
+By installing or using Sentrix from Databricks Marketplace, you agree to these Terms, the Privacy Policy, and the applicable Databricks Marketplace terms.
 
 ---
 
@@ -38,8 +38,8 @@ You agree to:
 Support is provided per the Support Policy during your subscription term.
 
 - Email: **gokulakrishnan@infoservices.com**
-- Hours: **10:00–17:00 IST** (business days)
-- Documentation: https://gokulakrishnan-info.github.io/data-sentinel-docs/
+- Hours: **10:00â€”17:00 IST** (business days)
+- Documentation: https://gokulakrishnan-info.github.io/sentrix-docs/
 
 ---
 

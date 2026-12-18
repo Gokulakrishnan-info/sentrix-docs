@@ -1,6 +1,6 @@
 PROPRIETARY SOFTWARE LICENSE
 
-Data Sentinel
+Sentrix
 Copyright (c) 2026 Info Services. All rights reserved.
 
 IMPORTANT: READ CAREFULLY BEFORE INSTALLING OR USING THIS SOFTWARE.
@@ -8,7 +8,7 @@ IMPORTANT: READ CAREFULLY BEFORE INSTALLING OR USING THIS SOFTWARE.
 This software and associated documentation files (the "Software") are proprietary
 to Info Services ("Licensor") and are licensed, not sold, to the customer
 ("Licensee") under the terms of the Databricks Marketplace agreement and the
-Data Sentinel Terms & Conditions.
+Sentrix Terms & Conditions.
 
 1. GRANT OF LICENSE
    Subject to payment of applicable fees and compliance with the Terms, Licensor

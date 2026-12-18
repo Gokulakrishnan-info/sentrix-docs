@@ -1,85 +1,36 @@
-# Data Sentinel User Guide - Quick Start
+# Sentrix User Guide — Quick Start
 
-**Audience:** Workspace users after Marketplace install  
-**Product:** Data Sentinel - Enterprise Data Quality for Databricks  
-**Time:** ~15 minutes for first Admin  
-**Auth:** Databricks Workspace Identity - no application login
+**Product:** Sentrix — Enterprise Data Quality for Databricks  
+**Auth:** Databricks Workspace Identity (no separate username or password)
 
 ---
 
-## Prerequisites
+## 1. Open Sentrix
 
-| Requirement | Notes |
-|-------------|--------|
-| Databricks workspace with **Apps** enabled | Marketplace install provisions the App |
-| **SQL warehouse** bound to the App | Configured in App resources (`sql-warehouse`) |
-| **Secret scope** | Scheduler token, Redis URL (per `deployment/app.yaml`) |
-| Unity Catalog metastore | Customer business catalogs for monitoring |
-| Metastore admin (for GRANT SQL) | Runs generated SQL manually — App never auto-GRANTs |
+From **Databricks -> Apps**, open **Sentrix**. Databricks authenticates you automatically via Workspace Identity (OBO).
 
----
+## 2. Complete One-Time Setup (Admin / `CAN_MANAGE`)
 
-## 5-minute path
-
-### 1. Open the App
-
-From **Databricks ? Apps**, open **Data Sentinel**. You are authenticated automatically.
-
-### 2. Complete Setup Wizard (first run)
+If this is a fresh install, an App Manager completes the guided Setup Wizard once:
 
 | Step | Action |
 |------|--------|
-| Workspace | Confirm identity and workspace context |
-| SQL Warehouse | Confirm warehouse is reachable |
-| Build infrastructure | Creates `dq_bootstrap` control tables (Data Sentinel only) |
-| Data scopes | Select catalogs/schemas to monitor |
-| Permissions | Review check results; copy **GRANT SQL** for your metastore admin |
-| Finish | Mark installation complete |
+| **Workspace** | Confirm workspace host and App identity |
+| **Infrastructure** | Click **Create Lakebase Project** *(default `sentrix-db`)* to create the DB, grant Admin + App roles, and initialize all `public.*` tables automatically — or click **Detect Lakebase Projects** to pick an existing project |
+| **App Admin** | Confirm / claim the first Admin account |
+| **Data scopes** | Select Unity Catalog catalogs and schemas to monitor |
+| **UC permissions** | Copy generated **GRANT SQL** and run it in a SQL Warehouse as a metastore admin |
+| **Finish** | Completes onboarding and opens the **Dashboard** |
 
-### 3. Claim Admin (if prompted)
+*Normal workspace users opening Sentrix before Setup finishes see an **Initial Setup Required** status card until an Admin finishes onboarding.*
 
-If no Admin exists, click **Claim Admin** in the banner. Future users default to **Viewer**.
+## 3. Assign Roles (Admin)
 
-### 4. Assign roles
+Go to **Settings -> Access Management** to promote Data Stewards/Engineers to **Editor** or additional **Admin** accounts (all JIT users default to **Viewer**).
 
-**Settings ? Access Management** — promote Editors or additional Admins as needed.
+## 4. Refresh Inventory, Add Rules & Run Checks (Editor+)
 
-### 5. Add rules and run
-
-1. **Asset Catalog** — select a table in scope  
-2. Create a data quality rule (Great Expectations expectation)  
-3. **Run** the rule  
-4. **Dashboard** — view KPIs and failures  
-
----
-
-## Day-2 operations (Admin)
-
-| Task | Where |
-|------|--------|
-| Add monitoring scope | **Integrations** ? Scope Tables |
-| Revalidate UC permissions | **Integrations** ? Validate Permissions |
-| Repair control infrastructure | **Integrations** ? Repair infrastructure |
-| Workspace preferences | **Settings** |
-| License | **Settings** or `/license` |
-
----
-
-## Roles at a glance
-
-| Role | Can do |
-|------|--------|
-| **Viewer** | Dashboard, Asset Catalog (read), history |
-| **Editor** | Viewer + create/edit/run rules |
-| **Admin** | Editor + Integrations, Settings, Access Management, license |
-
----
-
-## Related guides
-
-| Document | Purpose |
-|----------|---------|
-| [`MARKETPLACE_INSTALLATION_FLOW.md`](MARKETPLACE_INSTALLATION_FLOW.md) | Full install journey |
-| [`MARKETPLACE_ADMIN_GUIDE.md`](MARKETPLACE_ADMIN_GUIDE.md) | Administrator operations |
-| [`MARKETPLACE_FAQ.md`](MARKETPLACE_FAQ.md) | Common questions |
-| [`../../demo/DEMO_WALKTHROUGH.md`](../../demo/DEMO_WALKTHROUGH.md) | Demo workspace script |
+1. Open **Tables & Rules** (`/tables`) and click **Refresh inventory** to sync tables in your scoped schemas.
+2. Select a **catalog -> schema -> table** and add Great Expectations or custom SQL rules.
+3. Click **Run** (routes automatically via SQL Warehouse or Databricks Connect / Spark).
+4. Review trends, failure counts, and failed-row samples on **Overview (Dashboard)**.

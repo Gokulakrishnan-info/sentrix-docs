@@ -1,9 +1,9 @@
-# Privacy Policy — Data Sentinel
+# Privacy Policy â€” Sentrix
 
 **Effective date:** 2026-07-21  
 **Last updated:** 2026-07-21  
 **Vendor:** Info Services  
-**Product:** Data Sentinel (Databricks Native App)  
+**Product:** Sentrix (Databricks Native App)  
 **Website:** https://www.infoservices.com/
 
 > **Product draft:** Prepared for Marketplace packaging from Info Services inputs.  
@@ -13,13 +13,13 @@
 
 ## 1. Purpose
 
-This Privacy Policy describes how Info Services ("we", "us") handles information in connection with the Data Sentinel application distributed via Databricks Marketplace.
+This Privacy Policy describes how Info Services ("we", "us") handles information in connection with the Sentrix application distributed via Databricks Marketplace.
 
 ---
 
 ## 2. Data processing model
 
-Data Sentinel runs **inside the customer's Databricks workspace**. Customer data processed by the application:
+Sentrix runs **inside the customer's Databricks workspace**. Customer data processed by the application:
 
 - Remains in the customer's Unity Catalog and workspace infrastructure
 - Is not transmitted to a separate Info Services multi-tenant SaaS database for primary storage of customer table data
@@ -35,7 +35,7 @@ Data Sentinel runs **inside the customer's Databricks workspace**. Customer data
 | Identity | Workspace username/email via Databricks on-behalf-of (OBO) | Databricks-provided headers / App runtime |
 | Support data | Information you voluntarily provide in support emails | Support mailbox |
 
-We do **not** require customers to create a separate Data Sentinel login for Marketplace deployments.
+We do **not** require customers to create a separate Sentrix login for Marketplace deployments.
 
 ---
 
@@ -71,7 +71,7 @@ Customers are responsible for Unity Catalog grants, workspace access control, an
 ## 8. Contact
 
 Privacy and product inquiries: **gokulakrishnan@infoservices.com**  
-Info Services — Detroit (HQ), United States  
+Info Services â€” Detroit (HQ), United States  
 https://www.infoservices.com/
 
 ---
@@ -80,4 +80,4 @@ https://www.infoservices.com/
 
 We may update this policy. The current version is published at:
 
-https://gokulakrishnan-info.github.io/data-sentinel-docs/#/legal/privacy
+https://gokulakrishnan-info.github.io/sentrix-docs/#/legal/privacy
